@@ -57,7 +57,7 @@ echo "1) Controllo pulizia della radice (nessun vecchio file .java rimasto)..."
 for old in "${OLD_FILES[@]}"; do
     if [ -f "$old" ]; then
         echo "   ERRORE: vecchio file ancora presente nella radice -> $old"
-        echo "   Spostalo/rinominalo sotto src/it/freud/esport/... ed elimina l'originale."
+        echo "   Spostalo/rinominalo sotto src/it/freud4e/esport/... ed elimina l'originale."
         exit 1
     fi
 done
@@ -65,11 +65,11 @@ echo "   OK: radice pulita."
 
 # 2) Verifica struttura Source Root e file attesi
 EXPECTED_FILES=(
-    "src/it/freud/esport/iscrizioni/Giocatore.java"
-    "src/it/freud/esport/torneo/Giocatore.java"
-    "src/it/freud/esport/torneo/Partita.java"
-    "src/it/freud/esport/premi/CalcolatorePremio.java"
-    "src/it/freud/esport/app/Main.java"
+    "src/it/freud4e/esport/iscrizioni/Giocatore.java"
+    "src/it/freud4e/esport/torneo/Giocatore.java"
+    "src/it/freud4e/esport/torneo/Partita.java"
+    "src/it/freud4e/esport/premi/CalcolatorePremio.java"
+    "src/it/freud4e/esport/app/Main.java"
 )
 
 echo "2) Controllo struttura src/ e package reverse-domain..."
@@ -120,11 +120,11 @@ rm -rf bin_verifica
 javac -d bin_verifica "${EXPECTED_FILES[@]}"
 echo "   OK: compilazione completata senza errori."
 
-# 7) Esecuzione con java -cp bin_verifica it.freud.esport.app.Main
-echo "7) Esecuzione: java -cp bin_verifica it.freud.esport.app.Main"
+# 7) Esecuzione con java -cp bin_verifica it.freud4e.esport.app.Main
+echo "7) Esecuzione: java -cp bin_verifica it.freud4e.esport.app.Main"
 echo ""
 echo "--- Output prodotto ---"
-java -cp bin_verifica it.freud.esport.app.Main
+java -cp bin_verifica it.freud4e.esport.app.Main
 echo "-----------------------"
 
 # Pulizia cartella temporanea di verifica
