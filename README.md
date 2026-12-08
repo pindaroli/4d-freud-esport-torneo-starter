@@ -88,10 +88,15 @@ In `it.freud.esport.app.Main`:
    ```
 4. Verifica che dentro `src/` non ci sia alcun file `.class`.
 
-## Auto-verifica automatica (Git Bash su Windows, macOS, Linux, Codespaces)
+## Auto-verifica automatica
 
 Quando hai terminato, esegui dalla radice del progetto:
 
-```bash
-./verifica.sh
-```
+- **Windows (Git Bash) / Linux / Codespaces:**
+  ```bash
+  ./verifica.sh
+  ```
+- **macOS (Terminale):**
+  ```bash
+  ./verifica-mac.sh
+  ```
